@@ -84,6 +84,7 @@ pxe.atlc.twitter.com
 pxe.memx.twitter.com
 pxe.pdxa.twitter.com
 pxe.pdxc.twitter.com
+pxe.pdxx.twitter.com
 pxe.sfo2.twitter.com
 redfish-proxy.memx.twitter.com
 registry-rw-test.atla.twitter.com
@@ -118,6 +119,7 @@ trivy-staging.local.twitter.com
 trivy.atla.twitter.com
 trivy.local.twitter.com
 trivy.pdxa.twitter.com
+uauth.ise.twitter.com
 wilson.local.twitter.com
 wlm.atlc.twitter.com
 wlm.pdxc.twitter.com
@@ -131,4 +133,5 @@ xray.pdxa.twitter.com
 yum.atla.twitter.com
 yum.atlc.twitter.com
 yum.pdxa.twitter.com
+yum.pdxx.twitter.com
 yum.sfo2.twitter.com

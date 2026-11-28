@@ -3,26 +3,26 @@
     "certspotter": {
       "t.co": {
         "after": 18670019545,
-        "caught_up": false,
-        "last_poll": "2026-11-28T08:36:29Z"
+        "caught_up": true,
+        "last_poll": "2026-11-28T20:41:01Z"
       },
       "twimg.com": {
-        "after": 18604462894,
-        "caught_up": true,
-        "last_poll": "2026-11-28T08:36:29Z"
+        "after": 18687429550,
+        "caught_up": false,
+        "last_poll": "2026-11-28T20:41:01Z"
       },
       "twitter.com": {
-        "after": 18670794178,
+        "after": 18687429550,
         "caught_up": false,
-        "last_poll": "2026-11-28T08:36:29Z"
+        "last_poll": "2026-11-28T20:41:01Z"
       },
       "x.com": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-11-28T08:36:29Z"
+        "last_poll": "2026-11-28T20:41:01Z"
       }
     }
   },
-  "updated_at": "2026-11-28T08:36:29Z",
+  "updated_at": "2026-11-28T20:41:01Z",
   "version": 2
 }
