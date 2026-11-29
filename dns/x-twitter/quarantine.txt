@@ -168,7 +168,6 @@ ipmi.wilson.pdxv.twitter.com
 ipmi.wilson.pdxx.twitter.com
 isolation.atla.twitter.com
 kf.qus1.twitter.com
-ldapmaster.local.twitter.com
 looker-devel.qus1.twitter.com
 looker-staging.qus1.twitter.com
 nauth1.atlc.twitter.com
