@@ -4,25 +4,25 @@
       "t.co": {
         "after": 18670019545,
         "caught_up": true,
-        "last_poll": "2026-11-29T08:11:58Z"
+        "last_poll": "2026-11-29T21:03:56Z"
       },
       "twimg.com": {
         "after": 18687429550,
         "caught_up": true,
-        "last_poll": "2026-11-29T08:11:58Z"
+        "last_poll": "2026-11-29T21:03:56Z"
       },
       "twitter.com": {
-        "after": 18696142145,
+        "after": 18707859862,
         "caught_up": false,
-        "last_poll": "2026-11-29T08:11:58Z"
+        "last_poll": "2026-11-29T21:03:56Z"
       },
       "x.com": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-11-29T08:11:58Z"
+        "last_poll": "2026-11-29T21:03:56Z"
       }
     }
   },
-  "updated_at": "2026-11-29T08:11:58Z",
+  "updated_at": "2026-11-29T21:03:56Z",
   "version": 2
 }

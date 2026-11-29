@@ -96,6 +96,7 @@ compute-test.pdxa.twitter.com
 compute.pdxa.twitter.com
 compute.qua2.twitter.com
 compute.qud1.twitter.com
+configbus.local.twitter.com
 ddns3.atla.twitter.com
 dnsmgr.atla.twitter.com
 dnsmgr.atls.twitter.com

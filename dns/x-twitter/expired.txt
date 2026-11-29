@@ -3,7 +3,6 @@ api.wilson.sfo2.twitter.com
 audubon.local.memz.twitter.com
 audubon.memx.twitter.com
 audubon.memz.twitter.com
-audubon.pdxc.twitter.com
 cgit.atla.twitter.com
 cgit.local.twitter.com
 cgit.pdxa.twitter.com
@@ -38,7 +37,6 @@ o2-staging.pdxa.twitter.com
 o2.atla.twitter.com
 o2.local.twitter.com
 o2.pdxa.twitter.com
-postmaster.local.twitter.com
 puppetserver.atla.twitter.com
 puppetserver.atlb.twitter.com
 puppetserver.atlc.twitter.com
@@ -75,7 +73,6 @@ puppetserver3.smfc.twitter.com
 puppetserver3.smfv.twitter.com
 puppetserver3.syd2.twitter.com
 puppetserver3.tyo3.twitter.com
-pxe.atla.twitter.com
 pxe.atlc.twitter.com
 pxe.memx.twitter.com
 pxe.pdxa.twitter.com
@@ -103,7 +100,6 @@ staging.ipmi.wilson.pdxc.twitter.com
 staging.ipmi.wilson.sfo2.twitter.com
 stats.wilson.atlc.twitter.com
 stats.wilson.sfo2.twitter.com
-supermon.memy.twitter.com
 svn.atla.twitter.com
 svn.pdxa.twitter.com
 trivy-staging.local.twitter.com
@@ -115,7 +111,6 @@ wilson.local.twitter.com
 wlm.atlc.twitter.com
 wlm.pdxc.twitter.com
 wlm.sfo2.twitter.com
-xai-audubon.memy.twitter.com
 xai-rds.memx.twitter.com
 xray-staging.local.twitter.com
 xray.atla.twitter.com
