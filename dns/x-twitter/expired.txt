@@ -66,9 +66,6 @@ ldapsync.pdxc.twitter.com
 ldapsync.sfo2.twitter.com
 neteng.atlc.twitter.com
 neteng.pdxc.twitter.com
-o2-staging.atla.twitter.com
-o2-staging.local.twitter.com
-o2-staging.pdxa.twitter.com
 puppetserver.atla.twitter.com
 puppetserver.atlb.twitter.com
 puppetserver.atlc.twitter.com
@@ -138,8 +135,6 @@ trivy.local.twitter.com
 trivy.pdxa.twitter.com
 uauth.ise.twitter.com
 wlm.atlc.twitter.com
-wlm.pdxc.twitter.com
-wlm.sfo2.twitter.com
 xai-rds.memx.twitter.com
 xray-staging.local.twitter.com
 xray.atla.twitter.com
