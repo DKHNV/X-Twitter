@@ -2,8 +2,6 @@ api.wilson.local.twitter.com
 api.wilson.memy.twitter.com
 api.wilson.pdxa.twitter.com
 api.wilson.pdxc.twitter.com
-api.wilson.pdxs.twitter.com
-api.wilson.pdxv.twitter.com
 api.wilson.pdxx.twitter.com
 artifactory-ci-krb.local.twitter.com
 artifactory-ci.local.twitter.com
@@ -23,9 +21,9 @@ audubon.memo.twitter.com
 audubon.memp.twitter.com
 audubon.memu.twitter.com
 audubon.memw.twitter.com
+audubon.memy.twitter.com
 audubon.pdxa.twitter.com
 audubon.pdxm.twitter.com
-audubon.pdxx.twitter.com
 baremetal-console.atla.twitter.com
 baremetal-console.atlc.twitter.com
 baremetal-console.aust.twitter.com
@@ -130,8 +128,6 @@ ipmi.wilson.local.twitter.com
 ipmi.wilson.memy.twitter.com
 ipmi.wilson.pdxa.twitter.com
 ipmi.wilson.pdxc.twitter.com
-ipmi.wilson.pdxs.twitter.com
-ipmi.wilson.pdxv.twitter.com
 ipmi.wilson.pdxx.twitter.com
 isolation.atla.twitter.com
 kf.qus1.twitter.com
@@ -181,8 +177,6 @@ stats.wilson.local.twitter.com
 stats.wilson.memy.twitter.com
 stats.wilson.pdxa.twitter.com
 stats.wilson.pdxc.twitter.com
-stats.wilson.pdxs.twitter.com
-stats.wilson.pdxv.twitter.com
 stats.wilson.pdxx.twitter.com
 supermon.atla.twitter.com
 supermon.memx.twitter.com
@@ -200,12 +194,8 @@ wekas3.atla.twitter.com
 wlm.local.twitter.com
 wlm.memy.twitter.com
 wlm.pdxa.twitter.com
-wlm.pdxs.twitter.com
-wlm.pdxv.twitter.com
 wlm.pdxx.twitter.com
-xai-ndb.memx.twitter.com
 xai-repairhub.memx.twitter.com
-xai-twippy.memx.twitter.com
 xai-wilson.memx.twitter.com
 xai-wilson.memy.twitter.com
 xai-wlm.memx.twitter.com
