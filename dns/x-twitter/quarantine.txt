@@ -62,10 +62,8 @@ compute.qud1.twitter.com
 configbus.local.twitter.com
 ddns3.atla.twitter.com
 dnsmgr.atla.twitter.com
-dnsmgr.atls.twitter.com
 dnsmgr.local.twitter.com
 dnsmgr.pdxa.twitter.com
-dnsmgr.pdxs.twitter.com
 docker-local.artifactory.local.twitter.com
 docker-public.artifactory.local.twitter.com
 docker-releases-local.artifactory.local.twitter.com
@@ -143,7 +141,6 @@ nessus1.atls.twitter.com
 nessus2.atla.twitter.com
 nessus3.atla.twitter.com
 nessus4.atla.twitter.com
-neteng.memx.twitter.com
 neteng.pdxa.twitter.com
 pdx1.twitter.com
 pxe.local.twitter.com
