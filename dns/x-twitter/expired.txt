@@ -95,7 +95,6 @@ puppetserver3.syd2.twitter.com
 puppetserver3.tyo3.twitter.com
 pxe.memx.twitter.com
 pxe.pdxx.twitter.com
-redfish-proxy.memx.twitter.com
 service-proxy.qus1.twitter.com
 staging.ipmi.wilson.atla.twitter.com
 stats.wilson.pdxs.twitter.com

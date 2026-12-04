@@ -1,4 +1,8 @@
+api.wilson.atla.twitter.com
+api.wilson.atls.twitter.com
+api.wilson.atlv.twitter.com
 api.wilson.local.twitter.com
+api.wilson.memx.twitter.com
 api.wilson.memy.twitter.com
 api.wilson.pdxa.twitter.com
 api.wilson.pdxc.twitter.com
@@ -122,7 +126,11 @@ hadoop-tst-nn.atla.twitter.com
 hadoop-tst-rm.atla.twitter.com
 hbase-pcadmin.qus1.twitter.com
 hbase-pcadmintst.qus1.twitter.com
+ipmi.wilson.atla.twitter.com
+ipmi.wilson.atls.twitter.com
+ipmi.wilson.atlv.twitter.com
 ipmi.wilson.local.twitter.com
+ipmi.wilson.memx.twitter.com
 ipmi.wilson.memy.twitter.com
 ipmi.wilson.pdxa.twitter.com
 ipmi.wilson.pdxc.twitter.com
@@ -142,6 +150,7 @@ nessus2.atla.twitter.com
 nessus3.atla.twitter.com
 nessus4.atla.twitter.com
 neteng.pdxa.twitter.com
+new.wilson-stats.memy.twitter.com
 pdx1.twitter.com
 pxe.local.twitter.com
 pxe.memy.twitter.com
@@ -170,7 +179,11 @@ stardock.memx.twitter.com
 stardock.memy.twitter.com
 stardock.pdxa.twitter.com
 stardock.pdxx.twitter.com
+stats.wilson.atla.twitter.com
+stats.wilson.atls.twitter.com
+stats.wilson.atlv.twitter.com
 stats.wilson.local.twitter.com
+stats.wilson.memx.twitter.com
 stats.wilson.memy.twitter.com
 stats.wilson.pdxa.twitter.com
 stats.wilson.pdxc.twitter.com
@@ -188,6 +201,7 @@ victoriametrics-a.memy.twitter.com
 victoriametrics-b.memy.twitter.com
 victoriametrics-c.memy.twitter.com
 victoriametrics-d.memy.twitter.com
+wilson-stats.memy.twitter.com
 wlm.atla.twitter.com
 wlm.atls.twitter.com
 wlm.atlv.twitter.com
