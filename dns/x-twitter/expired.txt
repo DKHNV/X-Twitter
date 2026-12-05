@@ -42,16 +42,13 @@ audubon.syd1.twitter.com
 audubon.syd2.twitter.com
 audubon.tyo1.twitter.com
 audubon.tyo3.twitter.com
-cgit.atla.twitter.com
-cgit.local.twitter.com
-cgit.pdxa.twitter.com
 dnsmgr.atls.twitter.com
 dnsmgr.pdxs.twitter.com
 ipmi.wilson.pdxs.twitter.com
 ipmi.wilson.pdxv.twitter.com
 ldapmaster.local.twitter.com
 neteng.memx.twitter.com
-neteng.pdxc.twitter.com
+pdx1.twitter.com
 puppetserver.atla.twitter.com
 puppetserver.atlb.twitter.com
 puppetserver.atlc.twitter.com
@@ -95,8 +92,8 @@ puppetserver3.syd2.twitter.com
 puppetserver3.tyo3.twitter.com
 pxe.memx.twitter.com
 pxe.pdxx.twitter.com
+redfish-proxy.pdxx.twitter.com
 service-proxy.qus1.twitter.com
-staging.ipmi.wilson.atla.twitter.com
 stats.wilson.pdxs.twitter.com
 stats.wilson.pdxv.twitter.com
 uauth.ise.twitter.com
@@ -107,5 +104,4 @@ xai-ndb.memx.twitter.com
 xai-rds.memx.twitter.com
 xai-twippy.memx.twitter.com
 yum.memx.twitter.com
-yum.pdxa.twitter.com
 yum.pdxx.twitter.com

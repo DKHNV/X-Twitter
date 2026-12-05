@@ -17,6 +17,8 @@ audubon.atla.twitter.com
 audubon.atlb.twitter.com
 audubon.atlc.twitter.com
 audubon.atlm.twitter.com
+audubon.atls.twitter.com
+audubon.atlv.twitter.com
 audubon.aust.twitter.com
 audubon.hhry.twitter.com
 audubon.local.twitter.com
@@ -27,6 +29,8 @@ audubon.memw.twitter.com
 audubon.memy.twitter.com
 audubon.pdxa.twitter.com
 audubon.pdxm.twitter.com
+audubon.pdxs.twitter.com
+audubon.pdxv.twitter.com
 baremetal-console.atla.twitter.com
 baremetal-console.atlc.twitter.com
 baremetal-console.aust.twitter.com
@@ -137,6 +141,10 @@ ipmi.wilson.pdxc.twitter.com
 ipmi.wilson.pdxx.twitter.com
 isolation.atla.twitter.com
 kf.qus1.twitter.com
+ldap.local.twitter.com
+ldap.qus1.twitter.com
+ldapsync.local.twitter.com
+ldapsync.qus1.twitter.com
 looker-devel.qus1.twitter.com
 looker-staging.qus1.twitter.com
 nauth1.atlc.twitter.com
@@ -151,13 +159,11 @@ nessus3.atla.twitter.com
 nessus4.atla.twitter.com
 neteng.pdxa.twitter.com
 new.wilson-stats.memy.twitter.com
-pdx1.twitter.com
 pxe.local.twitter.com
 pxe.memy.twitter.com
 redfish-proxy.local.twitter.com
 redfish-proxy.memy.twitter.com
 redfish-proxy.pdxa.twitter.com
-redfish-proxy.pdxx.twitter.com
 registry-test.pdxa.twitter.com
 registry.pdxa.twitter.com
 rogit.atla.twitter.com
