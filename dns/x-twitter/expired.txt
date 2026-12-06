@@ -92,7 +92,6 @@ puppetserver3.tyo3.twitter.com
 redfish-proxy.pdxx.twitter.com
 stats.wilson.pdxs.twitter.com
 stats.wilson.pdxv.twitter.com
-uauth.ise.twitter.com
 wekas3.atla.twitter.com
 wlm.pdxs.twitter.com
 wlm.pdxv.twitter.com
