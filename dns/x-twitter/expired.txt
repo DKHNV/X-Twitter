@@ -89,8 +89,6 @@ puppetserver3.smfc.twitter.com
 puppetserver3.smfv.twitter.com
 puppetserver3.syd2.twitter.com
 puppetserver3.tyo3.twitter.com
-pxe.memx.twitter.com
-pxe.pdxx.twitter.com
 redfish-proxy.pdxx.twitter.com
 stats.wilson.pdxs.twitter.com
 stats.wilson.pdxv.twitter.com
@@ -101,4 +99,3 @@ wlm.pdxv.twitter.com
 xai-ndb.memx.twitter.com
 xai-twippy.memx.twitter.com
 yum.memx.twitter.com
-yum.pdxx.twitter.com

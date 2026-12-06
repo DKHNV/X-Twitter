@@ -62,7 +62,9 @@ compute-prod-voyage.atla.twitter.com
 compute-qus1-c3.twitter.com
 compute-qus1-c4.twitter.com
 compute-test-port.pdxa.twitter.com
+compute-test.atla.twitter.com
 compute-test.pdxa.twitter.com
+compute.atla.twitter.com
 compute.pdxa.twitter.com
 compute.qua2.twitter.com
 compute.qud1.twitter.com
@@ -75,8 +77,10 @@ dnsmgr.pdxa.twitter.com
 docker-local.artifactory.local.twitter.com
 docker-public.artifactory.local.twitter.com
 docker-releases-local.artifactory.local.twitter.com
+docker-test.atla.twitter.com
 docker-test.pdxa.twitter.com
 docker-virtual.artifactory.local.twitter.com
+docker.atla.twitter.com
 docker.pdxa.twitter.com
 git.atla.twitter.com
 git.local.twitter.com
@@ -157,6 +161,7 @@ nessus1.atls.twitter.com
 nessus2.atla.twitter.com
 nessus3.atla.twitter.com
 nessus4.atla.twitter.com
+neteng.atla.twitter.com
 neteng.pdxa.twitter.com
 new.wilson-stats.memy.twitter.com
 pxe.local.twitter.com
@@ -164,7 +169,11 @@ pxe.memy.twitter.com
 redfish-proxy.local.twitter.com
 redfish-proxy.memy.twitter.com
 redfish-proxy.pdxa.twitter.com
+registry-rw-test.atla.twitter.com
+registry-rw.atla.twitter.com
+registry-test.atla.twitter.com
 registry-test.pdxa.twitter.com
+registry.atla.twitter.com
 registry.pdxa.twitter.com
 rogit.atla.twitter.com
 rogit.local.twitter.com
@@ -196,6 +205,7 @@ stats.wilson.pdxc.twitter.com
 stats.wilson.pdxx.twitter.com
 supermon.atla.twitter.com
 supermon.memx.twitter.com
+svn.local.twitter.com
 syndication-o.twitter.com
 test.cftls.t.co
 thermos-proxy.atla.twitter.com
