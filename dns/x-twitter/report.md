@@ -1,17 +1,17 @@
 # X-Twitter DNS Maintenance Report
 
-Generated: `2026-12-06T21:01:49Z`
+Generated: `2026-12-07T09:17:38Z`
 
 ## DNS lifecycle
 
 | State | Hosts |
 |---|---:|
 | Active | 32 |
-| Pending | 42 |
-| Suspect | 51 |
-| Quarantine | 236 |
+| Pending | 17 |
+| Suspect | 72 |
+| Quarantine | 239 |
 | Excluded | 0 |
-| Expired | 100 |
+| Expired | 101 |
 
 ## HTTPS/TLS observation
 
@@ -40,16 +40,16 @@ Average stability: **81.2%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `mx3.twitter.com` | dead | `2026-08-21T12:31:52Z` | 340 | TIMEOUT | 199.59.148.207 | 0.0 | 24 |
-| `mx4.twitter.com` | dead | `2026-08-21T12:31:52Z` | 340 | TIMEOUT | 199.16.156.115 | 0.0 | 24 |
-| `r.twimg.com` | dead | `2026-08-21T09:44:03Z` | 341 | TIMEOUT | 104.244.42.73, 104.244.42.9 | 0.0 | 24 |
-| `syndication-o.twimg.com` | dead | `2026-08-21T09:44:03Z` | 341 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 24 |
-| `syndication.twimg.com` | dead | `2026-08-21T09:44:03Z` | 341 | TIMEOUT | 104.244.42.136, 104.244.42.200, 104.244.42.72 | 0.0 | 24 |
-| `www.t.co` | dead | `2026-08-21T09:44:03Z` | 341 | TLS_ERROR | 162.159.140.229, 172.66.0.227 | 0.0 | 24 |
+| `mx3.twitter.com` | dead | `2026-08-21T12:31:52Z` | 341 | TIMEOUT | 199.59.148.207 | 0.0 | 24 |
+| `mx4.twitter.com` | dead | `2026-08-21T12:31:52Z` | 341 | TIMEOUT | 199.16.156.115 | 0.0 | 24 |
+| `r.twimg.com` | dead | `2026-08-21T09:44:03Z` | 342 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 24 |
+| `syndication-o.twimg.com` | dead | `2026-08-21T09:44:03Z` | 342 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 24 |
+| `syndication.twimg.com` | dead | `2026-08-21T09:44:03Z` | 342 | TIMEOUT | 104.244.42.136, 104.244.42.200, 104.244.42.72 | 0.0 | 24 |
+| `www.t.co` | dead | `2026-08-21T09:44:03Z` | 342 | TLS_ERROR | 162.159.140.229, 172.66.0.227 | 0.0 | 24 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-06T21:01:49Z`
+Discovery state updated: `2026-12-07T09:17:38Z`
 
 ## Notes
 
