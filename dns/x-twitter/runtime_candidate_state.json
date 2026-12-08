@@ -1,5 +1,47 @@
 {
   "candidates": {
+    "1bc69ade04e67d0b79fab697164d2e403e01a3617cede83bcef10e6d55006462": {
+      "active_cycles": 5,
+      "candidate_id": "1bc69ade04e67d0b79fab697164d2e403e01a3617cede83bcef10e6d55006462",
+      "current_presence": true,
+      "current_routing_status": "expired",
+      "feed_present": true,
+      "first_intake_at": "2026-12-08T02:43:29Z",
+      "first_observed": "2026-12-07T16:50:51Z",
+      "hostname": "platform.x.com",
+      "last_external_at": "2026-12-07T16:46:37Z",
+      "last_intake_at": "2026-12-08T02:43:29Z",
+      "last_observed": "2026-12-07T16:50:51Z",
+      "observation_count": 1,
+      "presence_cycles": 61,
+      "reactivation_count": 0,
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "state": "observed",
+      "suffix": "x.com"
+    },
+    "20298fe3b419097c00ea3ccbfb4daec74ab20596e867c34151091dcb7c17f52b": {
+      "active_cycles": 5,
+      "candidate_id": "20298fe3b419097c00ea3ccbfb4daec74ab20596e867c34151091dcb7c17f52b",
+      "current_presence": true,
+      "current_routing_status": "expired",
+      "feed_present": true,
+      "first_intake_at": "2026-12-08T02:43:29Z",
+      "first_observed": "2026-12-07T16:50:51Z",
+      "hostname": "cdn.syndication.twimg.com",
+      "last_external_at": "2026-12-07T16:46:40Z",
+      "last_intake_at": "2026-12-08T02:43:29Z",
+      "last_observed": "2026-12-07T16:50:51Z",
+      "observation_count": 1,
+      "presence_cycles": 61,
+      "reactivation_count": 0,
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "state": "observed",
+      "suffix": "twimg.com"
+    },
     "2832b0e75c419ad7155e0b6bc28b7a8122855d3bcfa496fc03c597c0b6f21c18": {
       "active_cycles": 7,
       "candidate_id": "2832b0e75c419ad7155e0b6bc28b7a8122855d3bcfa496fc03c597c0b6f21c18",
@@ -10,7 +52,7 @@
       "first_observed": "2026-09-02T16:50:32Z",
       "hostname": "www.t.co",
       "last_external_at": "2026-09-02T16:45:41Z",
-      "last_intake_at": "2026-12-07T09:17:38Z",
+      "last_intake_at": "2026-12-08T02:43:29Z",
       "last_observed": "2026-09-02T16:51:35Z",
       "observation_count": 2,
       "presence_cycles": 3293,
@@ -31,7 +73,7 @@
       "first_observed": "2026-09-02T16:50:32Z",
       "hostname": "www.x.com",
       "last_external_at": "2026-09-02T17:03:14Z",
-      "last_intake_at": "2026-12-07T09:17:38Z",
+      "last_intake_at": "2026-12-08T02:43:29Z",
       "last_observed": "2026-09-02T17:06:39Z",
       "observation_count": 3,
       "presence_cycles": 3293,
@@ -52,7 +94,7 @@
       "first_observed": "2026-09-02T16:50:32Z",
       "hostname": "api.twitter.com",
       "last_external_at": "2026-09-02T16:41:13Z",
-      "last_intake_at": "2026-12-07T09:17:38Z",
+      "last_intake_at": "2026-12-08T02:43:29Z",
       "last_observed": "2026-09-02T16:51:35Z",
       "observation_count": 2,
       "presence_cycles": 3293,
@@ -64,43 +106,87 @@
       "suffix": "twitter.com"
     },
     "6a4e66e2b48ff07ad9f5e9cf302282bd3df50e1061cb21eedcc5f0ae2a241562": {
-      "active_cycles": 5,
+      "active_cycles": 10,
       "candidate_id": "6a4e66e2b48ff07ad9f5e9cf302282bd3df50e1061cb21eedcc5f0ae2a241562",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "expired",
       "feed_present": true,
       "first_intake_at": "2026-10-24T10:04:18Z",
       "first_observed": "2026-10-23T22:48:43Z",
       "hostname": "platform.twitter.com",
-      "last_external_at": "2026-10-23T22:46:15Z",
-      "last_intake_at": "2026-12-07T09:17:38Z",
-      "last_observed": "2026-10-23T23:19:04Z",
-      "observation_count": 2,
-      "presence_cycles": 120,
-      "reactivation_count": 0,
+      "last_external_at": "2026-12-07T16:46:38Z",
+      "last_intake_at": "2026-12-08T02:43:29Z",
+      "last_observed": "2026-12-07T16:50:51Z",
+      "observation_count": 3,
+      "presence_cycles": 181,
+      "reactivation_count": 1,
       "seen_dates": [
-        "2026-10-23"
+        "2026-10-23",
+        "2026-12-07"
       ],
       "state": "observed",
       "suffix": "twitter.com"
     },
     "93551fae5cafd85cf4ac90c19c450214bea3d2be39d06e415b8194b957380fbd": {
-      "active_cycles": 5,
+      "active_cycles": 14,
       "candidate_id": "93551fae5cafd85cf4ac90c19c450214bea3d2be39d06e415b8194b957380fbd",
-      "current_presence": false,
-      "current_routing_status": "absent",
+      "current_presence": true,
+      "current_routing_status": "expired",
       "feed_present": true,
       "first_intake_at": "2026-09-02T17:35:01Z",
       "first_observed": "2026-09-02T16:50:32Z",
       "hostname": "pbs.twimg.com",
-      "last_external_at": "2026-09-02T16:47:32Z",
-      "last_intake_at": "2026-12-07T09:17:38Z",
-      "last_observed": "2026-09-02T17:37:00Z",
-      "observation_count": 2,
-      "presence_cycles": 3293,
+      "last_external_at": "2026-12-07T17:03:44Z",
+      "last_intake_at": "2026-12-08T02:43:29Z",
+      "last_observed": "2026-12-07T17:06:08Z",
+      "observation_count": 4,
+      "presence_cycles": 3354,
+      "reactivation_count": 1,
+      "seen_dates": [
+        "2026-09-02",
+        "2026-12-07"
+      ],
+      "state": "observed",
+      "suffix": "twimg.com"
+    },
+    "b7fb9611b7ae83fcf0ec8b97da776a659a4d00e4878271f56cc0951d01ea929e": {
+      "active_cycles": 5,
+      "candidate_id": "b7fb9611b7ae83fcf0ec8b97da776a659a4d00e4878271f56cc0951d01ea929e",
+      "current_presence": true,
+      "current_routing_status": "expired",
+      "feed_present": true,
+      "first_intake_at": "2026-12-08T02:43:29Z",
+      "first_observed": "2026-12-07T16:50:51Z",
+      "hostname": "syndication.x.com",
+      "last_external_at": "2026-12-07T16:46:41Z",
+      "last_intake_at": "2026-12-08T02:43:29Z",
+      "last_observed": "2026-12-07T16:50:51Z",
+      "observation_count": 1,
+      "presence_cycles": 61,
       "reactivation_count": 0,
       "seen_dates": [
-        "2026-09-02"
+        "2026-12-07"
+      ],
+      "state": "observed",
+      "suffix": "x.com"
+    },
+    "e5ec191c596c390990d41df5f47d0472649168f9ac1e64b6bb7b30ce17cd89ac": {
+      "active_cycles": 8,
+      "candidate_id": "e5ec191c596c390990d41df5f47d0472649168f9ac1e64b6bb7b30ce17cd89ac",
+      "current_presence": true,
+      "current_routing_status": "expired",
+      "feed_present": true,
+      "first_intake_at": "2026-12-08T02:43:29Z",
+      "first_observed": "2026-12-07T16:50:51Z",
+      "hostname": "video.twimg.com",
+      "last_external_at": "2026-12-07T16:57:23Z",
+      "last_intake_at": "2026-12-08T02:43:29Z",
+      "last_observed": "2026-12-07T17:01:01Z",
+      "observation_count": 2,
+      "presence_cycles": 61,
+      "reactivation_count": 0,
+      "seen_dates": [
+        "2026-12-07"
       ],
       "state": "observed",
       "suffix": "twimg.com"
@@ -115,7 +201,7 @@
       "first_observed": "2026-09-02T16:50:32Z",
       "hostname": "api.x.com",
       "last_external_at": "2026-09-02T16:41:12Z",
-      "last_intake_at": "2026-12-07T09:17:38Z",
+      "last_intake_at": "2026-12-08T02:43:29Z",
       "last_observed": "2026-09-02T16:51:35Z",
       "observation_count": 2,
       "presence_cycles": 3293,
@@ -125,13 +211,34 @@
       ],
       "state": "observed",
       "suffix": "x.com"
+    },
+    "f5d4745be173197715211ae743ab333a5e982a646866545ce96c4d0307d7c717": {
+      "active_cycles": 2,
+      "candidate_id": "f5d4745be173197715211ae743ab333a5e982a646866545ce96c4d0307d7c717",
+      "current_presence": true,
+      "current_routing_status": "expired",
+      "feed_present": true,
+      "first_intake_at": "2026-12-08T02:43:29Z",
+      "first_observed": "2026-12-07T16:50:51Z",
+      "hostname": "syndication.twitter.com",
+      "last_external_at": "2026-12-07T16:48:21Z",
+      "last_intake_at": "2026-12-08T02:43:29Z",
+      "last_observed": "2026-12-07T16:50:51Z",
+      "observation_count": 1,
+      "presence_cycles": 61,
+      "reactivation_count": 0,
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "state": "observed",
+      "suffix": "twitter.com"
     }
   },
-  "last_intake_at": "2026-12-07T09:17:38Z",
+  "last_intake_at": "2026-12-08T02:43:29Z",
   "last_intake_status": "ok",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
   "schema_version": 1,
   "service": "x-twitter",
-  "source_content_hash": "a301d486e3c5fde4db6a1f8f20b37de7c28949fcc487552ba6a3dd79193dea15",
-  "source_generated_at": "2026-10-25T09:55:40Z"
+  "source_content_hash": "8a7d9a742b88921ae407d8c3f0753e94159a702d13194dfbad0eaec7e5715c07",
+  "source_generated_at": "2026-12-07T21:58:16Z"
 }

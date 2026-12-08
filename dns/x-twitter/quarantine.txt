@@ -7,6 +7,7 @@ api.wilson.memy.twitter.com
 api.wilson.pdxa.twitter.com
 api.wilson.pdxc.twitter.com
 api.wilson.pdxx.twitter.com
+api.wilson.sfo2.twitter.com
 artifactory-ci-krb.local.twitter.com
 artifactory-ci.local.twitter.com
 artifactory-krb.local.twitter.com
@@ -43,7 +44,6 @@ baremetal-console.memz.twitter.com
 baremetal-console.pdxa.twitter.com
 baremetal-console.pdxc.twitter.com
 baremetal-console.pdxx.twitter.com
-baremetal-tenancy-broker.memx.twitter.com
 binaries.local.twitter.com
 bootserv.atla.twitter.com
 bootserv.local.twitter.com
@@ -142,6 +142,7 @@ ipmi.wilson.memy.twitter.com
 ipmi.wilson.pdxa.twitter.com
 ipmi.wilson.pdxc.twitter.com
 ipmi.wilson.pdxx.twitter.com
+ipmi.wilson.sfo2.twitter.com
 isolation.atla.twitter.com
 kf.qus1.twitter.com
 ldap.local.twitter.com
@@ -161,17 +162,25 @@ nessus2.atla.twitter.com
 nessus3.atla.twitter.com
 nessus4.atla.twitter.com
 neteng.atla.twitter.com
+neteng.local.twitter.com
 neteng.pdxa.twitter.com
+neteng.sfo2.twitter.com
 new.wilson-stats.memy.twitter.com
+o2.atla.twitter.com
+o2.local.twitter.com
+o2.pdxa.twitter.com
 postmaster.local.twitter.com
 pxe.atla.twitter.com
 pxe.local.twitter.com
 pxe.memy.twitter.com
+pxe.pdxc.twitter.com
 redfish-proxy.local.twitter.com
 redfish-proxy.memy.twitter.com
 redfish-proxy.pdxa.twitter.com
 registry-rw-test.atla.twitter.com
+registry-rw-test.pdxa.twitter.com
 registry-rw.atla.twitter.com
+registry-rw.pdxa.twitter.com
 registry-test.atla.twitter.com
 registry-test.pdxa.twitter.com
 registry.atla.twitter.com
@@ -183,6 +192,9 @@ rogit.qus1.twitter.com
 rogit.smf1.twitter.com
 sai.twitter.com
 science-binaries.local.twitter.com
+staging.ipmi.wilson.local.twitter.com
+staging.ipmi.wilson.pdxa.twitter.com
+staging.ipmi.wilson.sfo2.twitter.com
 stardock-canary.atla.twitter.com
 stardock-canary.local.twitter.com
 stardock-canary.memx.twitter.com
@@ -204,6 +216,7 @@ stats.wilson.memy.twitter.com
 stats.wilson.pdxa.twitter.com
 stats.wilson.pdxc.twitter.com
 stats.wilson.pdxx.twitter.com
+stats.wilson.sfo2.twitter.com
 supermon.atla.twitter.com
 supermon.memx.twitter.com
 supermon.memy.twitter.com
@@ -220,6 +233,7 @@ victoriametrics-b.memy.twitter.com
 victoriametrics-c.memy.twitter.com
 victoriametrics-d.memy.twitter.com
 wilson-stats.memy.twitter.com
+wilson.local.twitter.com
 wlm.atla.twitter.com
 wlm.atls.twitter.com
 wlm.atlv.twitter.com
