@@ -46,10 +46,6 @@ baremetal-console.pdxc.twitter.com
 baremetal-console.pdxx.twitter.com
 binaries.local.twitter.com
 bootserv.atla.twitter.com
-bootserv.local.twitter.com
-bootserv.memx.twitter.com
-bootserv.memy.twitter.com
-bootserv.memz.twitter.com
 bootserv.pdxa.twitter.com
 bootserv.pdxx.twitter.com
 compute-ipam-test.pdxa.twitter.com
@@ -166,6 +162,9 @@ neteng.local.twitter.com
 neteng.pdxa.twitter.com
 neteng.sfo2.twitter.com
 new.wilson-stats.memy.twitter.com
+o2-staging.atla.twitter.com
+o2-staging.local.twitter.com
+o2-staging.pdxa.twitter.com
 o2.atla.twitter.com
 o2.local.twitter.com
 o2.pdxa.twitter.com
@@ -241,7 +240,9 @@ wlm.local.twitter.com
 wlm.memx.twitter.com
 wlm.memy.twitter.com
 wlm.pdxa.twitter.com
+wlm.pdxc.twitter.com
 wlm.pdxx.twitter.com
+wlm.sfo2.twitter.com
 xai-audubon.memx.twitter.com
 xai-audubon.memy.twitter.com
 xai-repairhub.memx.twitter.com

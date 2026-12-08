@@ -1,7 +1,11 @@
 api.wilson.atlc.twitter.com
+audubon.brox.twitter.com
 audubon.fdsx.twitter.com
 audubon.local.memz.twitter.com
 audubon.memz.twitter.com
+cgit.atla.twitter.com
+cgit.local.twitter.com
+cgit.pdxa.twitter.com
 ipmi-proxy.atla.twitter.com
 ipmi-proxy.atlc.twitter.com
 ipmi-proxy.local.twitter.com
@@ -22,9 +26,7 @@ ldapsync.pdxa.twitter.com
 ldapsync.pdxc.twitter.com
 ldapsync.sfo2.twitter.com
 neteng.atlc.twitter.com
-o2-staging.atla.twitter.com
-o2-staging.local.twitter.com
-o2-staging.pdxa.twitter.com
+neteng.pdxc.twitter.com
 pxe.atlc.twitter.com
 pxe.pdxa.twitter.com
 pxe.sfo2.twitter.com
@@ -38,6 +40,7 @@ servitor.local.twitter.com
 servitor.pdxa.twitter.com
 servitor.pdxc.twitter.com
 servitor.sfo2.twitter.com
+staging.ipmi.wilson.atla.twitter.com
 staging.ipmi.wilson.atlc.twitter.com
 staging.ipmi.wilson.pdxc.twitter.com
 stats.wilson.atlc.twitter.com
@@ -48,12 +51,11 @@ trivy.atla.twitter.com
 trivy.local.twitter.com
 trivy.pdxa.twitter.com
 wlm.atlc.twitter.com
-wlm.pdxc.twitter.com
-wlm.sfo2.twitter.com
 xray-staging.local.twitter.com
 xray.atla.twitter.com
 xray.local.twitter.com
 xray.pdxa.twitter.com
 yum.atla.twitter.com
 yum.atlc.twitter.com
+yum.pdxa.twitter.com
 yum.sfo2.twitter.com
