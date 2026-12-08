@@ -49,7 +49,7 @@
       "last_external_at": "2026-12-07T16:46:40Z",
       "last_observed": "2026-12-07T16:50:51Z",
       "observation_count": 1,
-      "presence_cycles": 202,
+      "presence_cycles": 237,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-12-07"
@@ -68,7 +68,7 @@
       "last_external_at": "2026-12-07T17:03:44Z",
       "last_observed": "2026-12-07T17:06:08Z",
       "observation_count": 4,
-      "presence_cycles": 3495,
+      "presence_cycles": 3530,
       "reactivation_count": 1,
       "seen_dates": [
         "2026-09-02",
@@ -88,7 +88,7 @@
       "last_external_at": "2026-12-07T16:46:38Z",
       "last_observed": "2026-12-07T16:50:51Z",
       "observation_count": 3,
-      "presence_cycles": 322,
+      "presence_cycles": 357,
       "reactivation_count": 1,
       "seen_dates": [
         "2026-10-23",
@@ -108,7 +108,7 @@
       "last_external_at": "2026-12-07T16:46:37Z",
       "last_observed": "2026-12-07T16:50:51Z",
       "observation_count": 1,
-      "presence_cycles": 202,
+      "presence_cycles": 237,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-12-07"
@@ -127,7 +127,7 @@
       "last_external_at": "2026-12-07T16:48:21Z",
       "last_observed": "2026-12-07T16:50:51Z",
       "observation_count": 1,
-      "presence_cycles": 202,
+      "presence_cycles": 237,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-12-07"
@@ -146,7 +146,7 @@
       "last_external_at": "2026-12-07T16:46:41Z",
       "last_observed": "2026-12-07T16:50:51Z",
       "observation_count": 1,
-      "presence_cycles": 202,
+      "presence_cycles": 237,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-12-07"
@@ -165,7 +165,7 @@
       "last_external_at": "2026-12-07T16:57:23Z",
       "last_observed": "2026-12-07T17:01:01Z",
       "observation_count": 2,
-      "presence_cycles": 202,
+      "presence_cycles": 237,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-12-07"
@@ -212,8 +212,8 @@
       "suffix": "x.com"
     }
   ],
-  "content_hash": "0b7210e540090e0adfc86bff5fdfb966ad554687e6b6eea8b0bf369d47033164",
-  "generated_at": "2026-12-08T09:57:56Z",
+  "content_hash": "676417bf5e933dc2a4ea1eb7d9c52c8c201d0d4454ff795cb5b1613c8b657a09",
+  "generated_at": "2026-12-08T15:41:06Z",
   "hash_algorithm": "sha256",
   "history_scope": "since_analytics_start",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
