@@ -2,27 +2,27 @@
   "sources": {
     "certspotter": {
       "t.co": {
-        "after": 18801122447,
-        "caught_up": true,
-        "last_poll": "2026-12-08T19:14:12Z"
+        "after": 18908981287,
+        "caught_up": false,
+        "last_poll": "2026-12-09T12:13:32Z"
       },
       "twimg.com": {
-        "after": 18780771674,
-        "caught_up": true,
-        "last_poll": "2026-12-08T19:14:12Z"
+        "after": 18905097267,
+        "caught_up": false,
+        "last_poll": "2026-12-09T12:13:32Z"
       },
       "twitter.com": {
-        "after": 18861596082,
-        "caught_up": true,
-        "last_poll": "2026-12-08T19:14:12Z"
+        "after": 18909761593,
+        "caught_up": false,
+        "last_poll": "2026-12-09T12:13:32Z"
       },
       "x.com": {
         "after": null,
         "caught_up": false,
-        "last_poll": "2026-12-08T19:14:12Z"
+        "last_poll": "2026-12-09T12:13:32Z"
       }
     }
   },
-  "updated_at": "2026-12-08T19:14:12Z",
+  "updated_at": "2026-12-09T12:13:32Z",
   "version": 2
 }

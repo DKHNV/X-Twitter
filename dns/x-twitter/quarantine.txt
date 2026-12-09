@@ -66,9 +66,6 @@ compute.qud1.twitter.com
 configbus.local.twitter.com
 ddns3.atla.twitter.com
 dev.cftls.t.co
-dnsmgr.atla.twitter.com
-dnsmgr.local.twitter.com
-dnsmgr.pdxa.twitter.com
 docker-local.artifactory.local.twitter.com
 docker-public.artifactory.local.twitter.com
 docker-releases-local.artifactory.local.twitter.com
@@ -189,7 +186,6 @@ rogit.local.twitter.com
 rogit.pdxa.twitter.com
 rogit.qus1.twitter.com
 rogit.smf1.twitter.com
-sai.twitter.com
 science-binaries.local.twitter.com
 staging.ipmi.wilson.local.twitter.com
 staging.ipmi.wilson.pdxa.twitter.com
