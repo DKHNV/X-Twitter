@@ -1,6 +1,6 @@
 # X-Twitter DNS Maintenance Report
 
-Generated: `2026-12-10T03:51:38Z`
+Generated: `2026-12-10T23:41:49Z`
 
 ## DNS lifecycle
 
@@ -8,8 +8,8 @@ Generated: `2026-12-10T03:51:38Z`
 |---|---:|
 | Active | 32 |
 | Pending | 58 |
-| Suspect | 68 |
-| Quarantine | 250 |
+| Suspect | 43 |
+| Quarantine | 275 |
 | Excluded | 0 |
 | Expired | 55 |
 
@@ -40,16 +40,16 @@ Average stability: **81.2%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `mx3.twitter.com` | dead | `2026-08-21T12:31:52Z` | 345 | TIMEOUT | 199.59.148.207 | 0.0 | 23 |
-| `mx4.twitter.com` | dead | `2026-08-21T12:31:52Z` | 345 | TIMEOUT | 199.16.156.115 | 0.0 | 23 |
-| `r.twimg.com` | dead | `2026-08-21T09:44:03Z` | 346 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 23 |
-| `syndication-o.twimg.com` | dead | `2026-08-21T09:44:03Z` | 346 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 23 |
-| `syndication.twimg.com` | dead | `2026-08-21T09:44:03Z` | 346 | TIMEOUT | 104.244.42.136, 104.244.42.200 | 0.0 | 23 |
-| `www.t.co` | dead | `2026-08-21T09:44:03Z` | 346 | TLS_ERROR | 162.159.140.229 | 0.0 | 23 |
+| `mx3.twitter.com` | dead | `2026-08-21T12:31:52Z` | 346 | TIMEOUT | 199.59.148.207 | 0.0 | 22 |
+| `mx4.twitter.com` | dead | `2026-08-21T12:31:52Z` | 346 | TIMEOUT | 199.16.156.115 | 0.0 | 22 |
+| `r.twimg.com` | dead | `2026-08-21T09:44:03Z` | 347 | TIMEOUT | 104.244.42.137, 104.244.42.73 | 0.0 | 22 |
+| `syndication-o.twimg.com` | dead | `2026-08-21T09:44:03Z` | 347 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 22 |
+| `syndication.twimg.com` | dead | `2026-08-21T09:44:03Z` | 347 | TIMEOUT | 104.244.42.200, 104.244.42.72, 104.244.42.8 | 0.0 | 22 |
+| `www.t.co` | dead | `2026-08-21T09:44:03Z` | 347 | TLS_ERROR | 162.159.140.229, 172.66.0.227 | 0.0 | 22 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-10T03:51:38Z`
+Discovery state updated: `2026-12-10T23:41:49Z`
 
 ## Notes
 
