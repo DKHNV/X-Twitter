@@ -1,17 +1,17 @@
 # X-Twitter DNS Maintenance Report
 
-Generated: `2026-12-09T12:13:32Z`
+Generated: `2026-12-10T03:51:38Z`
 
 ## DNS lifecycle
 
 | State | Hosts |
 |---|---:|
 | Active | 32 |
-| Pending | 55 |
-| Suspect | 67 |
+| Pending | 58 |
+| Suspect | 68 |
 | Quarantine | 250 |
 | Excluded | 0 |
-| Expired | 57 |
+| Expired | 55 |
 
 ## HTTPS/TLS observation
 
@@ -40,16 +40,16 @@ Average stability: **81.2%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `mx3.twitter.com` | dead | `2026-08-21T12:31:52Z` | 344 | TIMEOUT | 199.59.148.207 | 0.0 | 23 |
-| `mx4.twitter.com` | dead | `2026-08-21T12:31:52Z` | 344 | TIMEOUT | 199.16.156.115 | 0.0 | 23 |
-| `r.twimg.com` | dead | `2026-08-21T09:44:03Z` | 345 | TIMEOUT | 104.244.42.201, 104.244.42.73 | 0.0 | 23 |
-| `syndication-o.twimg.com` | dead | `2026-08-21T09:44:03Z` | 345 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 23 |
-| `syndication.twimg.com` | dead | `2026-08-21T09:44:03Z` | 345 | TIMEOUT | 104.244.42.136, 104.244.42.200, 104.244.42.72 | 0.0 | 23 |
-| `www.t.co` | dead | `2026-08-21T09:44:03Z` | 345 | TLS_ERROR | 162.159.140.229, 172.66.0.227 | 0.0 | 23 |
+| `mx3.twitter.com` | dead | `2026-08-21T12:31:52Z` | 345 | TIMEOUT | 199.59.148.207 | 0.0 | 23 |
+| `mx4.twitter.com` | dead | `2026-08-21T12:31:52Z` | 345 | TIMEOUT | 199.16.156.115 | 0.0 | 23 |
+| `r.twimg.com` | dead | `2026-08-21T09:44:03Z` | 346 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 23 |
+| `syndication-o.twimg.com` | dead | `2026-08-21T09:44:03Z` | 346 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 23 |
+| `syndication.twimg.com` | dead | `2026-08-21T09:44:03Z` | 346 | TIMEOUT | 104.244.42.136, 104.244.42.200 | 0.0 | 23 |
+| `www.t.co` | dead | `2026-08-21T09:44:03Z` | 346 | TLS_ERROR | 162.159.140.229 | 0.0 | 23 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-09T12:13:32Z`
+Discovery state updated: `2026-12-10T03:51:38Z`
 
 ## Notes
 

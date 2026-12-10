@@ -40,6 +40,8 @@ audubon.syd1.twitter.com
 audubon.syd2.twitter.com
 audubon.tyo1.twitter.com
 audubon.tyo3.twitter.com
+ipmi-proxy.brox.twitter.com
+ipmi-proxy.fdsx.twitter.com
 ipmi.wilson.pdxs.twitter.com
 ipmi.wilson.pdxv.twitter.com
 ldapmaster.local.twitter.com
@@ -50,6 +52,7 @@ puppetserver.pdxs.twitter.com
 puppetserver.pdxv.twitter.com
 stats.wilson.pdxs.twitter.com
 stats.wilson.pdxv.twitter.com
-uauth.ise.twitter.com
 wlm.pdxs.twitter.com
 wlm.pdxv.twitter.com
+xai-ndb.memx.twitter.com
+xai-twippy.memx.twitter.com
