@@ -49,7 +49,7 @@
       "last_external_at": "2026-12-07T16:46:40Z",
       "last_observed": "2026-12-07T16:50:51Z",
       "observation_count": 1,
-      "presence_cycles": 1004,
+      "presence_cycles": 1074,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-12-07"
@@ -68,7 +68,7 @@
       "last_external_at": "2026-12-07T17:03:44Z",
       "last_observed": "2026-12-07T17:06:08Z",
       "observation_count": 4,
-      "presence_cycles": 4297,
+      "presence_cycles": 4367,
       "reactivation_count": 1,
       "seen_dates": [
         "2026-09-02",
@@ -81,14 +81,14 @@
       "active_cycles": 11,
       "candidate_id": "6a4e66e2b48ff07ad9f5e9cf302282bd3df50e1061cb21eedcc5f0ae2a241562",
       "current_presence": true,
-      "current_routing_status": "grace",
+      "current_routing_status": "expired",
       "first_observed": "2026-10-23T22:48:43Z",
       "hostname": "platform.twitter.com",
       "id_version": 1,
       "last_external_at": "2026-12-07T16:46:38Z",
       "last_observed": "2026-12-07T16:50:51Z",
       "observation_count": 3,
-      "presence_cycles": 1124,
+      "presence_cycles": 1194,
       "reactivation_count": 1,
       "seen_dates": [
         "2026-10-23",
@@ -108,7 +108,7 @@
       "last_external_at": "2026-12-07T16:46:37Z",
       "last_observed": "2026-12-07T16:50:51Z",
       "observation_count": 1,
-      "presence_cycles": 1004,
+      "presence_cycles": 1074,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-12-07"
@@ -127,7 +127,7 @@
       "last_external_at": "2026-12-07T16:48:21Z",
       "last_observed": "2026-12-07T16:50:51Z",
       "observation_count": 1,
-      "presence_cycles": 1004,
+      "presence_cycles": 1074,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-12-07"
@@ -146,7 +146,7 @@
       "last_external_at": "2026-12-07T16:46:41Z",
       "last_observed": "2026-12-07T16:50:51Z",
       "observation_count": 1,
-      "presence_cycles": 1004,
+      "presence_cycles": 1074,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-12-07"
@@ -165,7 +165,7 @@
       "last_external_at": "2026-12-07T16:57:23Z",
       "last_observed": "2026-12-07T17:01:01Z",
       "observation_count": 2,
-      "presence_cycles": 1004,
+      "presence_cycles": 1074,
       "reactivation_count": 0,
       "seen_dates": [
         "2026-12-07"
@@ -212,8 +212,8 @@
       "suffix": "x.com"
     }
   ],
-  "content_hash": "af1ecd1cdd4f3db0ceadec3cf55fb52f3f725935eaace114914622c211249b2d",
-  "generated_at": "2026-12-11T09:55:08Z",
+  "content_hash": "b4d09406544a3a6813c9f4cedf628521eb1aa1d89e35b39d6178338817e20616",
+  "generated_at": "2026-12-11T15:53:08Z",
   "hash_algorithm": "sha256",
   "history_scope": "since_analytics_start",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
