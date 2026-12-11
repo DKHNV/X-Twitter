@@ -40,6 +40,8 @@ audubon.syd1.twitter.com
 audubon.syd2.twitter.com
 audubon.tyo1.twitter.com
 audubon.tyo3.twitter.com
+dnsmgr.atls.twitter.com
+dnsmgr.pdxs.twitter.com
 ipmi-proxy.brox.twitter.com
 ipmi-proxy.fdsx.twitter.com
 ipmi.wilson.pdxs.twitter.com

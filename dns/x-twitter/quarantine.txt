@@ -1,4 +1,5 @@
 api.wilson.atla.twitter.com
+api.wilson.atlc.twitter.com
 api.wilson.atls.twitter.com
 api.wilson.atlv.twitter.com
 api.wilson.local.twitter.com
@@ -20,8 +21,6 @@ audubon.atlc.twitter.com
 audubon.atlm.twitter.com
 audubon.atls.twitter.com
 audubon.atlv.twitter.com
-audubon.aust.twitter.com
-audubon.hhry.twitter.com
 audubon.local.memz.twitter.com
 audubon.local.twitter.com
 audubon.memo.twitter.com
@@ -57,7 +56,6 @@ compute-prod-anchor.pdxa.twitter.com
 compute-prod-truck.pdxa.twitter.com
 compute-prod-voyage.atla.twitter.com
 compute-qus1-c3.twitter.com
-compute-qus1-c4.twitter.com
 compute-test-port.pdxa.twitter.com
 compute-test.atla.twitter.com
 compute-test.pdxa.twitter.com
@@ -128,6 +126,7 @@ hadoop-tst-nn.atla.twitter.com
 hadoop-tst-rm.atla.twitter.com
 hbase-pcadmin.qus1.twitter.com
 hbase-pcadmintst.qus1.twitter.com
+ipmi-proxy.atla.twitter.com
 ipmi-proxy.atlc.twitter.com
 ipmi-proxy.local.twitter.com
 ipmi-proxy.memx.twitter.com
@@ -136,6 +135,7 @@ ipmi-proxy.pdxa.twitter.com
 ipmi-proxy.pdxc.twitter.com
 ipmi-proxy.pdxx.twitter.com
 ipmi.wilson.atla.twitter.com
+ipmi.wilson.atlc.twitter.com
 ipmi.wilson.atls.twitter.com
 ipmi.wilson.atlv.twitter.com
 ipmi.wilson.local.twitter.com
@@ -148,12 +148,14 @@ ipmi.wilson.sfo2.twitter.com
 isolation.atla.twitter.com
 kf.qus1.twitter.com
 ldap.atla.twitter.com
+ldap.atlc.twitter.com
 ldap.local.twitter.com
 ldap.pdxa.twitter.com
 ldap.pdxc.twitter.com
 ldap.qus1.twitter.com
 ldap.sfo2.twitter.com
 ldapsync.atla.twitter.com
+ldapsync.atlc.twitter.com
 ldapsync.local.twitter.com
 ldapsync.pdxa.twitter.com
 ldapsync.pdxc.twitter.com
@@ -190,6 +192,7 @@ pxe.local.twitter.com
 pxe.memy.twitter.com
 pxe.pdxa.twitter.com
 pxe.pdxc.twitter.com
+pxe.sfo2.twitter.com
 redfish-proxy.local.twitter.com
 redfish-proxy.memy.twitter.com
 redfish-proxy.pdxa.twitter.com
@@ -207,9 +210,19 @@ rogit.pdxa.twitter.com
 rogit.qus1.twitter.com
 rogit.smf1.twitter.com
 science-binaries.local.twitter.com
+service-proxy.qua2.twitter.com
+service-proxy.qud1.twitter.com
 service.qus1.twitter.com
+servitor.atla.twitter.com
+servitor.atlc.twitter.com
+servitor.local.twitter.com
+servitor.pdxa.twitter.com
+servitor.pdxc.twitter.com
+servitor.sfo2.twitter.com
+staging.ipmi.wilson.atlc.twitter.com
 staging.ipmi.wilson.local.twitter.com
 staging.ipmi.wilson.pdxa.twitter.com
+staging.ipmi.wilson.pdxc.twitter.com
 staging.ipmi.wilson.sfo2.twitter.com
 stardock-canary.atla.twitter.com
 stardock-canary.local.twitter.com
@@ -224,6 +237,7 @@ stardock.memy.twitter.com
 stardock.pdxa.twitter.com
 stardock.pdxx.twitter.com
 stats.wilson.atla.twitter.com
+stats.wilson.atlc.twitter.com
 stats.wilson.atls.twitter.com
 stats.wilson.atlv.twitter.com
 stats.wilson.local.twitter.com
@@ -238,11 +252,16 @@ supermon.memx.twitter.com
 supermon.memy.twitter.com
 svn.atla.twitter.com
 svn.local.twitter.com
+svn.pdxa.twitter.com
 syndication-o.twitter.com
 test.cftls.t.co
 thermos-proxy.atla.twitter.com
 thermos-proxy.local.twitter.com
 thermos-proxy.pdxa.twitter.com
+trivy-staging.local.twitter.com
+trivy.atla.twitter.com
+trivy.local.twitter.com
+trivy.pdxa.twitter.com
 tw-ton.twitter.com
 twimg.com
 victoriametrics-a.memy.twitter.com
@@ -268,6 +287,10 @@ xai-repairhub.memx.twitter.com
 xai-wilson.memx.twitter.com
 xai-wilson.memy.twitter.com
 xai-wlm.memx.twitter.com
+xray-staging.local.twitter.com
+xray.atla.twitter.com
+xray.local.twitter.com
+xray.pdxa.twitter.com
 yum.atla.twitter.com
 yum.atlc.twitter.com
 yum.local.twitter.com
