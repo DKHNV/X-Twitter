@@ -1,7 +1,7 @@
 {
   "candidates": {
     "1bc69ade04e67d0b79fab697164d2e403e01a3617cede83bcef10e6d55006462": {
-      "classified_at": "2026-12-11T15:59:06Z",
+      "classified_at": "2026-12-12T09:59:05Z",
       "decision": "observed",
       "eligibility": {
         "criteria": {
@@ -21,15 +21,15 @@
       },
       "evidence": {
         "active_cycles": 6,
-        "current_presence": true,
-        "current_routing_status": "expired",
+        "current_presence": false,
+        "current_routing_status": "absent",
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
         "observation_count": 1,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 1004,
+        "presence_cycles": 1095,
         "reactivation_count": 0,
         "seen_days": 1
       },
@@ -39,19 +39,19 @@
       "version": 1
     },
     "20298fe3b419097c00ea3ccbfb4daec74ab20596e867c34151091dcb7c17f52b": {
-      "classified_at": "2026-12-11T15:59:06Z",
+      "classified_at": "2026-12-12T09:59:05Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 5,
-        "current_presence": true,
-        "current_routing_status": "expired",
+        "current_presence": false,
+        "current_routing_status": "absent",
         "exact_dns_present": true,
         "exact_dns_status": "active",
         "feed_present": true,
         "observation_count": 1,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 1004,
+        "presence_cycles": 1095,
         "reactivation_count": 0,
         "seen_days": 1
       },
@@ -61,7 +61,7 @@
       "version": 1
     },
     "2832b0e75c419ad7155e0b6bc28b7a8122855d3bcfa496fc03c597c0b6f21c18": {
-      "classified_at": "2026-12-11T15:59:06Z",
+      "classified_at": "2026-12-12T09:59:05Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 7,
@@ -83,7 +83,7 @@
       "version": 1
     },
     "572e720da7fa733bf6b21076d481e502a1b7d110138a55fbe839ac04a9d3f09b": {
-      "classified_at": "2026-12-11T15:59:06Z",
+      "classified_at": "2026-12-12T09:59:05Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 7,
@@ -105,7 +105,7 @@
       "version": 1
     },
     "5eb24a0f1c2e8245b441a13d48e8f6edb9762e24b452a4488a6d2abda94a4b98": {
-      "classified_at": "2026-12-11T15:59:06Z",
+      "classified_at": "2026-12-12T09:59:05Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 3,
@@ -127,19 +127,19 @@
       "version": 1
     },
     "6a4e66e2b48ff07ad9f5e9cf302282bd3df50e1061cb21eedcc5f0ae2a241562": {
-      "classified_at": "2026-12-11T15:59:06Z",
+      "classified_at": "2026-12-12T09:59:05Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 11,
-        "current_presence": true,
-        "current_routing_status": "grace",
+        "current_presence": false,
+        "current_routing_status": "expired",
         "exact_dns_present": true,
         "exact_dns_status": "active",
         "feed_present": true,
         "observation_count": 3,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 1124,
+        "presence_cycles": 1215,
         "reactivation_count": 1,
         "seen_days": 2
       },
@@ -149,19 +149,19 @@
       "version": 1
     },
     "93551fae5cafd85cf4ac90c19c450214bea3d2be39d06e415b8194b957380fbd": {
-      "classified_at": "2026-12-11T15:59:06Z",
+      "classified_at": "2026-12-12T09:59:05Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 14,
-        "current_presence": true,
-        "current_routing_status": "expired",
+        "current_presence": false,
+        "current_routing_status": "absent",
         "exact_dns_present": true,
         "exact_dns_status": "active",
         "feed_present": true,
         "observation_count": 4,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 4297,
+        "presence_cycles": 4388,
         "reactivation_count": 1,
         "seen_days": 2
       },
@@ -171,7 +171,7 @@
       "version": 1
     },
     "b7fb9611b7ae83fcf0ec8b97da776a659a4d00e4878271f56cc0951d01ea929e": {
-      "classified_at": "2026-12-11T15:59:06Z",
+      "classified_at": "2026-12-12T09:59:05Z",
       "decision": "observed",
       "eligibility": {
         "criteria": {
@@ -191,15 +191,15 @@
       },
       "evidence": {
         "active_cycles": 6,
-        "current_presence": true,
-        "current_routing_status": "expired",
+        "current_presence": false,
+        "current_routing_status": "absent",
         "exact_dns_present": false,
         "exact_dns_status": null,
         "feed_present": true,
         "observation_count": 1,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 1004,
+        "presence_cycles": 1095,
         "reactivation_count": 0,
         "seen_days": 1
       },
@@ -209,19 +209,19 @@
       "version": 1
     },
     "e5ec191c596c390990d41df5f47d0472649168f9ac1e64b6bb7b30ce17cd89ac": {
-      "classified_at": "2026-12-11T15:59:06Z",
+      "classified_at": "2026-12-12T09:59:05Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 8,
-        "current_presence": true,
-        "current_routing_status": "expired",
+        "current_presence": false,
+        "current_routing_status": "absent",
         "exact_dns_present": true,
         "exact_dns_status": "active",
         "feed_present": true,
         "observation_count": 2,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 1004,
+        "presence_cycles": 1095,
         "reactivation_count": 0,
         "seen_days": 1
       },
@@ -231,7 +231,7 @@
       "version": 1
     },
     "f2d81f8d63040e89ab261e81a3d966752c68bc7d158cd113af81589449495110": {
-      "classified_at": "2026-12-11T15:59:06Z",
+      "classified_at": "2026-12-12T09:59:05Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 4,
@@ -253,19 +253,19 @@
       "version": 1
     },
     "f5d4745be173197715211ae743ab333a5e982a646866545ce96c4d0307d7c717": {
-      "classified_at": "2026-12-11T15:59:06Z",
+      "classified_at": "2026-12-12T09:59:05Z",
       "decision": "observe_only",
       "evidence": {
         "active_cycles": 3,
-        "current_presence": true,
-        "current_routing_status": "expired",
+        "current_presence": false,
+        "current_routing_status": "absent",
         "exact_dns_present": true,
         "exact_dns_status": "active",
         "feed_present": true,
         "observation_count": 1,
         "policy_excluded": false,
         "policy_rule": null,
-        "presence_cycles": 1004,
+        "presence_cycles": 1095,
         "reactivation_count": 0,
         "seen_days": 1
       },
@@ -275,7 +275,7 @@
       "version": 1
     }
   },
-  "classified_at": "2026-12-11T15:59:06Z",
+  "classified_at": "2026-12-12T09:59:05Z",
   "counts": {
     "candidate": 0,
     "observe_only": 9,
@@ -284,8 +284,8 @@
   },
   "mode": "shadow",
   "service": "x-twitter",
-  "source_content_hash": "af1ecd1cdd4f3db0ceadec3cf55fb52f3f725935eaace114914622c211249b2d",
-  "source_generated_at": "2026-12-11T09:55:08Z",
-  "source_last_intake_at": "2026-12-11T15:59:06Z",
+  "source_content_hash": "7ece829e17c3805a7d63e80e245d5b6d6f1dc56d693bfa92d30c9c3026ed45f2",
+  "source_generated_at": "2026-12-12T03:58:38Z",
+  "source_last_intake_at": "2026-12-12T09:59:05Z",
   "version": 1
 }
