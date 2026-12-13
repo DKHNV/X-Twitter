@@ -29,6 +29,7 @@ audubon.memo.twitter.com
 audubon.memp.twitter.com
 audubon.memu.twitter.com
 audubon.memw.twitter.com
+audubon.memx.twitter.com
 audubon.memy.twitter.com
 audubon.memz.twitter.com
 audubon.pdxa.twitter.com
@@ -60,7 +61,6 @@ compute-prod-admiral.smf1.twitter.com
 compute-prod-anchor.pdxa.twitter.com
 compute-prod-truck.pdxa.twitter.com
 compute-prod-voyage.atla.twitter.com
-compute-qus1-c3.twitter.com
 compute-test-port.pdxa.twitter.com
 compute-test.atla.twitter.com
 compute-test.pdxa.twitter.com
@@ -171,12 +171,6 @@ nauth1.atlc.twitter.com
 nauth1.smfc.twitter.com
 nauth2.atlc.twitter.com
 nauth2.smfc.twitter.com
-nessus1.atla.twitter.com
-nessus1.atlc.twitter.com
-nessus1.atls.twitter.com
-nessus2.atla.twitter.com
-nessus3.atla.twitter.com
-nessus4.atla.twitter.com
 neteng.atla.twitter.com
 neteng.atlc.twitter.com
 neteng.local.twitter.com
@@ -218,6 +212,7 @@ rogit.smf1.twitter.com
 science-binaries.local.twitter.com
 service-proxy.qua2.twitter.com
 service-proxy.qud1.twitter.com
+service-proxy.qus1.twitter.com
 service.qus1.twitter.com
 servitor.atla.twitter.com
 servitor.atlc.twitter.com
@@ -262,7 +257,6 @@ svn.local.twitter.com
 svn.pdxa.twitter.com
 syndication-o.twitter.com
 test.cftls.t.co
-thermos-proxy.pdxa.twitter.com
 trivy-staging.local.twitter.com
 trivy.atla.twitter.com
 trivy.local.twitter.com
@@ -288,6 +282,7 @@ wlm.pdxx.twitter.com
 wlm.sfo2.twitter.com
 xai-audubon.memx.twitter.com
 xai-audubon.memy.twitter.com
+xai-rds.memx.twitter.com
 xai-repairhub.memx.twitter.com
 xai-wilson.memx.twitter.com
 xai-wilson.memy.twitter.com
