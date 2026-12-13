@@ -38,16 +38,10 @@ audubon.pdxm.twitter.com
 audubon.pdxs.twitter.com
 audubon.pdxv.twitter.com
 baremetal-console.atla.twitter.com
-baremetal-console.atlc.twitter.com
-baremetal-console.aust.twitter.com
 baremetal-console.local.twitter.com
-baremetal-console.memw.twitter.com
 baremetal-console.memx.twitter.com
 baremetal-console.memy.twitter.com
-baremetal-console.memz.twitter.com
 baremetal-console.pdxa.twitter.com
-baremetal-console.pdxc.twitter.com
-baremetal-console.pdxx.twitter.com
 binaries.local.twitter.com
 bootserv.atla.twitter.com
 bootserv.pdxa.twitter.com
@@ -188,9 +182,11 @@ postmaster.local.twitter.com
 pxe.atla.twitter.com
 pxe.atlc.twitter.com
 pxe.local.twitter.com
+pxe.memx.twitter.com
 pxe.memy.twitter.com
 pxe.pdxa.twitter.com
 pxe.pdxc.twitter.com
+pxe.pdxx.twitter.com
 pxe.sfo2.twitter.com
 redfish-proxy.local.twitter.com
 redfish-proxy.memx.twitter.com
@@ -263,6 +259,7 @@ trivy.local.twitter.com
 trivy.pdxa.twitter.com
 tw-ton.twitter.com
 twimg.com
+uauth.ise.twitter.com
 victoriametrics-a.memy.twitter.com
 victoriametrics-b.memy.twitter.com
 victoriametrics-c.memy.twitter.com
@@ -296,4 +293,5 @@ yum.atlc.twitter.com
 yum.local.twitter.com
 yum.memy.twitter.com
 yum.pdxa.twitter.com
+yum.pdxx.twitter.com
 yum.sfo2.twitter.com
