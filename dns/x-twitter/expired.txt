@@ -6,11 +6,6 @@ baremetal-console.memw.twitter.com
 baremetal-console.memz.twitter.com
 baremetal-console.pdxc.twitter.com
 baremetal-console.pdxx.twitter.com
-baremetal-tenancy-broker.memx.twitter.com
-bootserv.local.twitter.com
-bootserv.memx.twitter.com
-bootserv.memy.twitter.com
-bootserv.memz.twitter.com
 compute-qus1-c3.twitter.com
 compute-qus1-c4.twitter.com
 dnsmgr.atla.twitter.com

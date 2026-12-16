@@ -48,11 +48,13 @@ ipmi-proxy.fdsx.twitter.com
 ipmi.wilson.pdxs.twitter.com
 ipmi.wilson.pdxv.twitter.com
 neteng.memx.twitter.com
+pdx1.twitter.com
 puppetserver.atls.twitter.com
 puppetserver.atlv.twitter.com
 puppetserver.local.twitter.com
 puppetserver.pdxs.twitter.com
 puppetserver.pdxv.twitter.com
+redfish-proxy.pdxx.twitter.com
 stats.wilson.pdxs.twitter.com
 stats.wilson.pdxv.twitter.com
 wlm.pdxs.twitter.com
