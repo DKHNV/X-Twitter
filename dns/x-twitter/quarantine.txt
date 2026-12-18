@@ -102,6 +102,8 @@ compute.qud1.twitter.com
 configbus.local.twitter.com
 ddns3.atla.twitter.com
 dev.cftls.t.co
+dnsmgr.atls.twitter.com
+dnsmgr.pdxs.twitter.com
 docker-local.artifactory.local.twitter.com
 docker-public.artifactory.local.twitter.com
 docker-releases-local.artifactory.local.twitter.com

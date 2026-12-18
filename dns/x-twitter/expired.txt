@@ -12,7 +12,6 @@ baremetal-console.memz.twitter.com
 baremetal-console.pdxc.twitter.com
 baremetal-console.pdxx.twitter.com
 compute-qus1-c3.twitter.com
-compute-qus1-c4.twitter.com
 kf.qus1.twitter.com
 nessus1.atla.twitter.com
 nessus1.atlc.twitter.com
@@ -59,4 +58,3 @@ puppetserver3.tyo3.twitter.com
 thermos-proxy.atla.twitter.com
 thermos-proxy.local.twitter.com
 thermos-proxy.pdxa.twitter.com
-yum.pdxc.twitter.com
