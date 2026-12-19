@@ -3,9 +3,9 @@
     "abs.twimg.com": {
       "attempts": [
         {
-          "cipher": "TLS_AES_256_GCM_SHA384",
+          "cipher": "TLS_AES_128_GCM_SHA256",
           "http_status": 400,
-          "ip": "104.18.39.59",
+          "ip": "140.248.148.159",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -216,20 +216,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 400,
+          "ip": "140.248.148.159",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "abs.twimg.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
-        "104.18.39.59",
-        "172.64.148.197"
+        "140.248.148.159",
+        "146.75.28.159"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -449,20 +457,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 404,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "api.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -682,20 +698,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 404,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "api.x.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -915,20 +939,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 404,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "canary.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1148,21 +1180,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 404,
+          "ip": "140.248.148.159",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "cdn.syndication.twimg.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "140.248.148.159",
-        "146.75.28.159",
-        "146.75.36.159"
+        "146.75.28.159"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1382,20 +1421,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 404,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "cdn.syndication.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
-        "162.159.140.229",
-        "172.66.0.227"
+        "162.159.140.229"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1615,20 +1661,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 403,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "mobile.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1641,9 +1695,9 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 362,
+      "consecutive_failures": 363,
       "ever_alive": false,
-      "failure_observations": 362,
+      "failure_observations": 363,
       "failure_since": "2026-08-21T12:31:52Z",
       "first_seen": "2026-08-21T12:31:52Z",
       "history": [
@@ -1846,15 +1900,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 25,
-      "history_samples": 25,
+      "history_failures": 26,
+      "history_samples": 26,
       "history_successes": 0,
       "hostname": "mx3.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": {
-        "at": "2026-12-19T12:53:38Z",
+        "at": "2026-12-19T17:25:01Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -1885,9 +1947,9 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 362,
+      "consecutive_failures": 363,
       "ever_alive": false,
-      "failure_observations": 362,
+      "failure_observations": 363,
       "failure_since": "2026-08-21T12:31:52Z",
       "first_seen": "2026-08-21T12:31:52Z",
       "history": [
@@ -2090,15 +2152,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 25,
-      "history_samples": 25,
+      "history_failures": 26,
+      "history_samples": 26,
       "history_successes": 0,
       "hostname": "mx4.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": {
-        "at": "2026-12-19T12:53:38Z",
+        "at": "2026-12-19T17:25:01Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -2336,21 +2406,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 400,
+          "ip": "104.18.37.127",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "pbs.twimg.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.37.127",
-        "146.75.28.159",
-        "172.64.150.129"
+        "140.248.148.159",
+        "146.75.28.159"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2359,7 +2437,7 @@
         {
           "cipher": "TLS_AES_128_GCM_SHA256",
           "http_status": 403,
-          "ip": "146.75.28.157",
+          "ip": "140.248.148.157",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -2570,19 +2648,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 403,
+          "ip": "140.248.148.157",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "platform.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
+        "140.248.148.157",
         "146.75.28.157"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2802,20 +2889,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 403,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "pro.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3035,20 +3130,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 405,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "publish.x.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3073,9 +3176,9 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 363,
+      "consecutive_failures": 364,
       "ever_alive": false,
-      "failure_observations": 363,
+      "failure_observations": 364,
       "failure_since": "2026-08-21T09:44:03Z",
       "first_seen": "2026-08-21T09:44:03Z",
       "history": [
@@ -3278,15 +3381,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 25,
-      "history_samples": 25,
+      "history_failures": 26,
+      "history_samples": 26,
       "history_successes": 0,
       "hostname": "r.twimg.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": {
-        "at": "2026-12-19T12:53:38Z",
+        "at": "2026-12-19T17:25:01Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -3343,9 +3454,9 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 363,
+      "consecutive_failures": 364,
       "ever_alive": false,
-      "failure_observations": 363,
+      "failure_observations": 364,
       "failure_since": "2026-08-21T09:44:03Z",
       "first_seen": "2026-08-21T09:44:03Z",
       "history": [
@@ -3548,15 +3659,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 25,
-      "history_samples": 25,
+      "history_failures": 26,
+      "history_samples": 26,
       "history_successes": 0,
       "hostname": "syndication-o.twimg.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": {
-        "at": "2026-12-19T12:53:38Z",
+        "at": "2026-12-19T17:25:01Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -3596,26 +3715,14 @@
       "attempts": [
         {
           "detail": "timed out",
-          "ip": "104.244.42.200",
-          "port": 443,
-          "status": "TIMEOUT"
-        },
-        {
-          "detail": "timed out",
           "ip": "104.244.42.72",
-          "port": 443,
-          "status": "TIMEOUT"
-        },
-        {
-          "detail": "timed out",
-          "ip": "104.244.42.8",
           "port": 443,
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 363,
+      "consecutive_failures": 364,
       "ever_alive": false,
-      "failure_observations": 363,
+      "failure_observations": 364,
       "failure_since": "2026-08-21T09:44:03Z",
       "first_seen": "2026-08-21T09:44:03Z",
       "history": [
@@ -3818,31 +3925,27 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 25,
-      "history_samples": 25,
+      "history_failures": 26,
+      "history_samples": 26,
       "history_successes": 0,
       "hostname": "syndication.twimg.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": {
-        "at": "2026-12-19T12:53:38Z",
+        "at": "2026-12-19T17:25:01Z",
         "attempts": [
           {
             "detail": "timed out",
-            "ip": "104.244.42.200",
-            "port": 443,
-            "status": "TIMEOUT"
-          },
-          {
-            "detail": "timed out",
             "ip": "104.244.42.72",
-            "port": 443,
-            "status": "TIMEOUT"
-          },
-          {
-            "detail": "timed out",
-            "ip": "104.244.42.8",
             "port": 443,
             "status": "TIMEOUT"
           }
@@ -3853,9 +3956,7 @@
         "type": "TIMEOUT"
       },
       "last_ipv4": [
-        "104.244.42.200",
-        "104.244.42.72",
-        "104.244.42.8"
+        "104.244.42.72"
       ],
       "last_result": "FAILURE",
       "last_success": null,
@@ -4078,20 +4179,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 404,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "syndication.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4311,20 +4420,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 200,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "t.co",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4333,7 +4450,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 301,
-          "ip": "172.66.0.227",
+          "ip": "162.159.140.229",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -4544,19 +4661,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 301,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "td.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
+        "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -4776,20 +4902,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 301,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "tdapi.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5009,13 +5143,21 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 301,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "tdweb.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": {
         "at": "2026-09-21T17:35:16Z",
         "attempts": [
@@ -5036,7 +5178,7 @@
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5256,19 +5398,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 400,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "ton.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
-        "162.159.140.229"
+        "162.159.140.229",
+        "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5488,20 +5639,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 301,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "tweetdeck.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5721,20 +5880,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 200,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -5954,20 +6121,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 410,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "upload.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6187,20 +6362,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 400,
+          "ip": "104.18.36.146",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "video-cf.twimg.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.36.146",
         "172.64.151.110"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6420,20 +6603,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 400,
+          "ip": "104.18.36.146",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "video-s.twimg.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.36.146",
         "172.64.151.110"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6653,20 +6844,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 400,
+          "ip": "104.18.36.146",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "video.twimg.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "104.18.36.146",
-        "172.64.151.110"
+        "140.248.148.158",
+        "146.75.28.158"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -6685,9 +6885,9 @@
           "status": "TLS_ERROR"
         }
       ],
-      "consecutive_failures": 363,
+      "consecutive_failures": 364,
       "ever_alive": false,
-      "failure_observations": 363,
+      "failure_observations": 364,
       "failure_since": "2026-08-21T09:44:03Z",
       "first_seen": "2026-08-21T09:44:03Z",
       "history": [
@@ -6892,15 +7092,23 @@
             "TLS_ERROR"
           ],
           "type": "TLS_ERROR"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TLS_ERROR"
+          ],
+          "type": "TLS_ERROR"
         }
       ],
-      "history_failures": 25,
-      "history_samples": 25,
+      "history_failures": 26,
+      "history_samples": 26,
       "history_successes": 0,
       "hostname": "www.t.co",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": {
-        "at": "2026-12-19T12:53:38Z",
+        "at": "2026-12-19T17:25:01Z",
         "attempts": [
           {
             "detail": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)",
@@ -7145,20 +7353,27 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 301,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "www.twitter.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
-        "162.159.140.229",
-        "172.66.0.227"
+        "162.159.140.229"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7378,20 +7593,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 301,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "www.x.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
         "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -7400,7 +7623,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 200,
-          "ip": "172.66.0.227",
+          "ip": "162.159.140.229",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -7611,23 +7834,32 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-19T17:25:01Z",
+          "http_status": 200,
+          "ip": "162.159.140.229",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 25,
-      "history_successes": 25,
+      "history_samples": 26,
+      "history_successes": 26,
       "hostname": "x.com",
-      "last_check": "2026-12-19T12:53:38Z",
+      "last_check": "2026-12-19T17:25:01Z",
       "last_failure": null,
       "last_ipv4": [
+        "162.159.140.229",
         "172.66.0.227"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-19T12:53:38Z",
+      "last_success": "2026-12-19T17:25:01Z",
       "stability_score": 100.0,
       "status": "alive"
     }
   },
-  "updated_at": "2026-12-19T12:53:38Z",
+  "updated_at": "2026-12-19T17:25:01Z",
   "version": 3
 }
