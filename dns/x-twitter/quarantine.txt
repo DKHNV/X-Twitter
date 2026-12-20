@@ -224,6 +224,7 @@ o2-staging.pdxa.twitter.com
 o2.atla.twitter.com
 o2.local.twitter.com
 o2.pdxa.twitter.com
+pdx1.twitter.com
 postmaster.local.twitter.com
 puppetserver.atls.twitter.com
 puppetserver.atlv.twitter.com
@@ -243,6 +244,7 @@ redfish-proxy.local.twitter.com
 redfish-proxy.memx.twitter.com
 redfish-proxy.memy.twitter.com
 redfish-proxy.pdxa.twitter.com
+redfish-proxy.pdxx.twitter.com
 registry-rw-test.atla.twitter.com
 registry-rw-test.pdxa.twitter.com
 registry-rw.atla.twitter.com

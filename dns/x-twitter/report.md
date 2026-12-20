@@ -1,17 +1,17 @@
 # X-Twitter DNS Maintenance Report
 
-Generated: `2026-12-19T21:48:24Z`
+Generated: `2026-12-20T05:49:20Z`
 
 ## DNS lifecycle
 
 | State | Hosts |
 |---|---:|
 | Active | 32 |
-| Pending | 7 |
-| Suspect | 14 |
-| Quarantine | 355 |
+| Pending | 8 |
+| Suspect | 12 |
+| Quarantine | 357 |
 | Excluded | 0 |
-| Expired | 55 |
+| Expired | 54 |
 
 ## HTTPS/TLS observation
 
@@ -40,16 +40,16 @@ Average stability: **81.2%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `mx3.twitter.com` | dead | `2026-08-21T12:31:52Z` | 364 | TIMEOUT | 199.59.148.207 | 0.0 | 26 |
-| `mx4.twitter.com` | dead | `2026-08-21T12:31:52Z` | 364 | TIMEOUT | 199.16.156.115 | 0.0 | 26 |
-| `r.twimg.com` | dead | `2026-08-21T09:44:03Z` | 365 | TIMEOUT | 104.244.42.201, 104.244.42.73, 104.244.42.9 | 0.0 | 26 |
-| `syndication-o.twimg.com` | dead | `2026-08-21T09:44:03Z` | 365 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 26 |
-| `syndication.twimg.com` | dead | `2026-08-21T09:44:03Z` | 365 | TIMEOUT | 104.244.42.136, 104.244.42.200, 104.244.42.72 | 0.0 | 26 |
-| `www.t.co` | dead | `2026-08-21T09:44:03Z` | 365 | MULTIPLE | 151.101.66.146, 162.159.140.229 | 0.0 | 26 |
+| `mx3.twitter.com` | dead | `2026-08-21T12:31:52Z` | 365 | TIMEOUT | 199.59.148.207 | 0.0 | 27 |
+| `mx4.twitter.com` | dead | `2026-08-21T12:31:52Z` | 365 | TIMEOUT | 199.16.156.115 | 0.0 | 27 |
+| `r.twimg.com` | dead | `2026-08-21T09:44:03Z` | 366 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 27 |
+| `syndication-o.twimg.com` | dead | `2026-08-21T09:44:03Z` | 366 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 27 |
+| `syndication.twimg.com` | dead | `2026-08-21T09:44:03Z` | 366 | TIMEOUT | 104.244.42.136, 104.244.42.200, 104.244.42.72 | 0.0 | 27 |
+| `www.t.co` | dead | `2026-08-21T09:44:03Z` | 366 | MULTIPLE | 151.101.2.146, 162.159.140.229 | 0.0 | 27 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-19T21:48:24Z`
+Discovery state updated: `2026-12-20T05:49:20Z`
 
 ## Notes
 

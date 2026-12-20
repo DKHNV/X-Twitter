@@ -8,7 +8,5 @@ bootserv.memz.twitter.com
 dnsmgr.atla.twitter.com
 dnsmgr.local.twitter.com
 dnsmgr.pdxa.twitter.com
-pdx1.twitter.com
-redfish-proxy.pdxx.twitter.com
 sai.twitter.com
 wekas3.atla.twitter.com
