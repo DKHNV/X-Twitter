@@ -70,7 +70,6 @@ audubon.syd1.twitter.com
 audubon.syd2.twitter.com
 audubon.tyo1.twitter.com
 audubon.tyo3.twitter.com
-baremetal-console.atla.twitter.com
 baremetal-console.memx.twitter.com
 binaries.local.twitter.com
 bootserv.atla.twitter.com
