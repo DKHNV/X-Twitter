@@ -8,15 +8,9 @@ audubon.memp.twitter.com
 audubon.memu.twitter.com
 audubon.memw.twitter.com
 baremetal-console.atla.twitter.com
-baremetal-console.atlc.twitter.com
-baremetal-console.aust.twitter.com
 baremetal-console.local.twitter.com
-baremetal-console.memw.twitter.com
 baremetal-console.memy.twitter.com
-baremetal-console.memz.twitter.com
 baremetal-console.pdxa.twitter.com
-baremetal-console.pdxc.twitter.com
-baremetal-console.pdxx.twitter.com
 compute-ipam-test.pdxa.twitter.com
 compute-ipam.pdxa.twitter.com
 compute-prod-admiral.smf1.twitter.com
