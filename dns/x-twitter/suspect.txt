@@ -1,6 +1,7 @@
-baremetal-tenancy-broker.local.twitter.com
+audubon.aust.twitter.com
+audubon.hhry.twitter.com
+audubon.local.twitter.com
 baremetal-tenancy-broker.memx.twitter.com
-baremetal-tenancy-broker.memy.twitter.com
 bootserv.local.twitter.com
 bootserv.memx.twitter.com
 bootserv.memy.twitter.com
@@ -10,5 +11,4 @@ dnsmgr.atla.twitter.com
 dnsmgr.local.twitter.com
 dnsmgr.pdxa.twitter.com
 sai.twitter.com
-wekas3.atla.twitter.com
 yum.pdxc.twitter.com

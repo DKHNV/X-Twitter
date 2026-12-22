@@ -1,6 +1,3 @@
-audubon.aust.twitter.com
-audubon.hhry.twitter.com
-audubon.local.twitter.com
 baremetal-console.atlc.twitter.com
 baremetal-console.aust.twitter.com
 baremetal-console.memw.twitter.com
