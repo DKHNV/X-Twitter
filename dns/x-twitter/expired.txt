@@ -1,4 +1,7 @@
+api.wilson.local.twitter.com
+artifactory-ci-krb.local.twitter.com
 artifactory-ci.local.twitter.com
+artifactory-krb.local.twitter.com
 artifactory-staging-krb.local.twitter.com
 artifactory-staging.local.twitter.com
 artifactory.local.twitter.com
@@ -8,6 +11,7 @@ audubon.memo.twitter.com
 audubon.memp.twitter.com
 audubon.memu.twitter.com
 audubon.memw.twitter.com
+audubon.pdxm.twitter.com
 baremetal-console.atla.twitter.com
 baremetal-console.local.twitter.com
 baremetal-console.memx.twitter.com
@@ -58,6 +62,7 @@ hadoop-tst-nn.atla.twitter.com
 hadoop-tst-rm.atla.twitter.com
 hbase-pcadmin.qus1.twitter.com
 hbase-pcadmintst.qus1.twitter.com
+ipmi.wilson.local.twitter.com
 looker-devel.qus1.twitter.com
 looker-staging.qus1.twitter.com
 nauth1.atlc.twitter.com
@@ -103,6 +108,7 @@ puppetserver3.syd2.twitter.com
 puppetserver3.tyo3.twitter.com
 registry-test.pdxa.twitter.com
 registry.pdxa.twitter.com
+stats.wilson.local.twitter.com
 supermon.memx.twitter.com
 xai-repairhub.memx.twitter.com
 xai-wilson.memx.twitter.com

@@ -1,6 +1,6 @@
 # X-Twitter DNS Maintenance Report
 
-Generated: `2026-12-23T06:48:12Z`
+Generated: `2026-12-23T14:34:00Z`
 
 ## DNS lifecycle
 
@@ -8,10 +8,10 @@ Generated: `2026-12-23T06:48:12Z`
 |---|---:|
 | Active | 32 |
 | Pending | 14 |
-| Suspect | 17 |
-| Quarantine | 291 |
+| Suspect | 12 |
+| Quarantine | 290 |
 | Excluded | 0 |
-| Expired | 109 |
+| Expired | 115 |
 
 ## HTTPS/TLS observation
 
@@ -40,16 +40,16 @@ Average stability: **81.2%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `mx3.twitter.com` | dead | `2026-08-21T12:31:52Z` | 374 | TIMEOUT | 199.59.148.207 | 0.0 | 31 |
-| `mx4.twitter.com` | dead | `2026-08-21T12:31:52Z` | 374 | TIMEOUT | 199.16.156.115 | 0.0 | 31 |
-| `r.twimg.com` | dead | `2026-08-21T09:44:03Z` | 375 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 31 |
-| `syndication-o.twimg.com` | dead | `2026-08-21T09:44:03Z` | 375 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 31 |
-| `syndication.twimg.com` | dead | `2026-08-21T09:44:03Z` | 375 | TIMEOUT | 104.244.42.136, 104.244.42.200, 104.244.42.8 | 0.0 | 31 |
-| `www.t.co` | dead | `2026-08-21T09:44:03Z` | 375 | TLS_ERROR | 162.159.140.229, 172.66.0.227 | 0.0 | 31 |
+| `mx3.twitter.com` | dead | `2026-08-21T12:31:52Z` | 375 | TIMEOUT | 199.59.148.207 | 0.0 | 31 |
+| `mx4.twitter.com` | dead | `2026-08-21T12:31:52Z` | 375 | TIMEOUT | 199.16.156.115 | 0.0 | 31 |
+| `r.twimg.com` | dead | `2026-08-21T09:44:03Z` | 376 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 31 |
+| `syndication-o.twimg.com` | dead | `2026-08-21T09:44:03Z` | 376 | TIMEOUT | 104.244.42.137, 104.244.42.201, 104.244.42.73 | 0.0 | 31 |
+| `syndication.twimg.com` | dead | `2026-08-21T09:44:03Z` | 376 | TIMEOUT | 104.244.42.136, 104.244.42.8 | 0.0 | 31 |
+| `www.t.co` | dead | `2026-08-21T09:44:03Z` | 376 | TLS_ERROR | 162.159.140.229 | 0.0 | 31 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-23T06:48:12Z`
+Discovery state updated: `2026-12-23T14:34:00Z`
 
 ## Notes
 
