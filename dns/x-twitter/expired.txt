@@ -8,8 +8,6 @@ artifactory.local.twitter.com
 audubon.atla.twitter.com
 audubon.atlm.twitter.com
 audubon.memo.twitter.com
-audubon.memp.twitter.com
-audubon.memu.twitter.com
 audubon.memw.twitter.com
 audubon.pdxm.twitter.com
 baremetal-console.atla.twitter.com
