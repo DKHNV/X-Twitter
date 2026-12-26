@@ -18,6 +18,7 @@ audubon.atlb.twitter.com
 audubon.atlc.twitter.com
 audubon.atls.twitter.com
 audubon.atlv.twitter.com
+audubon.aust.twitter.com
 audubon.brox.twitter.com
 audubon.chi1.twitter.com
 audubon.dfw1.twitter.com
@@ -26,6 +27,7 @@ audubon.dxb2.twitter.com
 audubon.fdsx.twitter.com
 audubon.fra1.twitter.com
 audubon.fra2.twitter.com
+audubon.hhry.twitter.com
 audubon.hkg1.twitter.com
 audubon.iad1.twitter.com
 audubon.iad2.twitter.com
@@ -34,6 +36,7 @@ audubon.itm2.twitter.com
 audubon.lab1.twitter.com
 audubon.lax1.twitter.com
 audubon.local.memz.twitter.com
+audubon.local.twitter.com
 audubon.lon1.twitter.com
 audubon.lon2.twitter.com
 audubon.lon3.twitter.com
@@ -76,6 +79,7 @@ bootserv.memz.twitter.com
 cgit.atla.twitter.com
 cgit.local.twitter.com
 cgit.pdxa.twitter.com
+compute-qus1-c4.twitter.com
 compute-test.atla.twitter.com
 compute.atla.twitter.com
 configbus.local.twitter.com
@@ -115,7 +119,6 @@ ipmi.wilson.pdxs.twitter.com
 ipmi.wilson.pdxv.twitter.com
 ipmi.wilson.pdxx.twitter.com
 ipmi.wilson.sfo2.twitter.com
-isolation.atla.twitter.com
 ldap.atla.twitter.com
 ldap.atlc.twitter.com
 ldap.local.twitter.com
@@ -263,5 +266,6 @@ yum.local.twitter.com
 yum.memx.twitter.com
 yum.memy.twitter.com
 yum.pdxa.twitter.com
+yum.pdxc.twitter.com
 yum.pdxx.twitter.com
 yum.sfo2.twitter.com

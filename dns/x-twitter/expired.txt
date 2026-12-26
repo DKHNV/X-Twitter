@@ -83,6 +83,7 @@ hadoop-tst-rm.atla.twitter.com
 hbase-pcadmin.qus1.twitter.com
 hbase-pcadmintst.qus1.twitter.com
 ipmi.wilson.local.twitter.com
+isolation.atla.twitter.com
 looker-devel.qus1.twitter.com
 looker-staging.qus1.twitter.com
 nauth1.atlc.twitter.com
