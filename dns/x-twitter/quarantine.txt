@@ -109,6 +109,7 @@ ipmi.wilson.memy.twitter.com
 ipmi.wilson.pdxs.twitter.com
 ipmi.wilson.pdxv.twitter.com
 ipmi.wilson.sfo2.twitter.com
+kf.qus1.twitter.com
 ldap.atla.twitter.com
 ldap.atlc.twitter.com
 ldap.local.twitter.com
