@@ -173,6 +173,5 @@ victoriametrics-d.memy.twitter.com
 wlm.local.twitter.com
 wlm.pdxa.twitter.com
 wlm.pdxx.twitter.com
-xai-repairhub.memx.twitter.com
 xai-wilson.memx.twitter.com
 xai-wlm.memx.twitter.com
