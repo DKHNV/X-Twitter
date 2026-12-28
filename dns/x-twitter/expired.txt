@@ -8,8 +8,7 @@ artifactory-staging-krb.local.twitter.com
 artifactory-staging.local.twitter.com
 audubon.atla.twitter.com
 audubon.atlm.twitter.com
-audubon.memo.twitter.com
-audubon.memw.twitter.com
+audubon.pdxa.twitter.com
 audubon.pdxm.twitter.com
 baremetal-console.atla.twitter.com
 baremetal-console.local.twitter.com
@@ -28,7 +27,7 @@ compute-prod-voyage.atla.twitter.com
 compute-test-port.pdxa.twitter.com
 compute-test.pdxa.twitter.com
 compute.pdxa.twitter.com
-compute.qua2.twitter.com
+ddns3.atla.twitter.com
 docker-local.artifactory.local.twitter.com
 docker-public.artifactory.local.twitter.com
 docker-releases-local.artifactory.local.twitter.com
@@ -57,19 +56,13 @@ gitsprimary-basic.local.twitter.com
 gitsprimary.local.twitter.com
 gitsreplica.local.twitter.com
 gitssecondary.local.twitter.com
-hbase-pcadmin.qus1.twitter.com
+hadoop-mltst.qus1.twitter.com
 hbase-pcadmintst.qus1.twitter.com
 ipmi.wilson.local.twitter.com
 ipmi.wilson.pdxa.twitter.com
 ipmi.wilson.pdxc.twitter.com
 ipmi.wilson.pdxx.twitter.com
 isolation.atla.twitter.com
-looker-devel.qus1.twitter.com
-looker-staging.qus1.twitter.com
-nauth1.atlc.twitter.com
-nauth1.smfc.twitter.com
-nauth2.atlc.twitter.com
-nauth2.smfc.twitter.com
 neteng.pdxa.twitter.com
 puppetserver.atla.twitter.com
 puppetserver.atlb.twitter.com
@@ -132,6 +125,7 @@ stats.wilson.local.twitter.com
 stats.wilson.pdxa.twitter.com
 stats.wilson.pdxc.twitter.com
 stats.wilson.pdxx.twitter.com
+supermon.atla.twitter.com
 supermon.memx.twitter.com
 syndication-o.twitter.com
 tw-ton.twitter.com

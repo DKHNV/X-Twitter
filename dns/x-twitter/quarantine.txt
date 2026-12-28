@@ -49,7 +49,6 @@ audubon.nyc1.twitter.com
 audubon.nyc2.twitter.com
 audubon.pao1.twitter.com
 audubon.par1.twitter.com
-audubon.pdxa.twitter.com
 audubon.pdxc.twitter.com
 audubon.pdxs.twitter.com
 audubon.pdxv.twitter.com
@@ -87,7 +86,6 @@ compute-qus1-c4.twitter.com
 compute-test.atla.twitter.com
 compute.atla.twitter.com
 configbus.local.twitter.com
-ddns3.atla.twitter.com
 dev.cftls.t.co
 dnsmgr.atla.twitter.com
 dnsmgr.atls.twitter.com
@@ -96,7 +94,6 @@ dnsmgr.pdxa.twitter.com
 dnsmgr.pdxs.twitter.com
 docker-test.atla.twitter.com
 docker.atla.twitter.com
-hadoop-mltst.qus1.twitter.com
 ipmi-proxy.atla.twitter.com
 ipmi-proxy.atlc.twitter.com
 ipmi-proxy.brox.twitter.com
@@ -203,7 +200,6 @@ stats.wilson.memy.twitter.com
 stats.wilson.pdxs.twitter.com
 stats.wilson.pdxv.twitter.com
 stats.wilson.sfo2.twitter.com
-supermon.atla.twitter.com
 supermon.memy.twitter.com
 svn.atla.twitter.com
 svn.local.twitter.com
