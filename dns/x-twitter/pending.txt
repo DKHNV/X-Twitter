@@ -2,6 +2,7 @@ artifactory-ci.local.twitter.com
 artifactory-staging-krb.local.twitter.com
 artifactory-staging.local.twitter.com
 artifactory.local.twitter.com
+audubon.atla.twitter.com
 audubon.memo.twitter.com
 audubon.memw.twitter.com
 baremetal-console.atla.twitter.com
@@ -59,4 +60,5 @@ nauth2.smfc.twitter.com
 registry-test.pdxa.twitter.com
 registry.pdxa.twitter.com
 xai-repairhub.memx.twitter.com
+xai-wilson.memx.twitter.com
 xai-wlm.memx.twitter.com
